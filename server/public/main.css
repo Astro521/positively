@@ -17,9 +17,9 @@ body {
   background-color: #eee;
 }
 
-.nav {
+.navBar {
   /* display: flex;
-  flex-direction: row;
+  flex-direction: column;
   flex-wrap: wrap; */
   background-color: #1b1446;
   height: 100%;
@@ -27,9 +27,28 @@ body {
   min-height: 4rem;
 }
 
+.navItems {
+  align-items: center;
+  justify-content: center;
+}
+
 .navItems svg {
   width: 2rem;
   height: 2rem;
+}
+
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 4rem;
+}
+
+.logo {
+  max-height: 3rem;
+  /* width: 3rem;
+  height: 3rem; */
 }
 
 .card {
@@ -122,11 +141,6 @@ body {
   /* background-color: #1B1446 ; */
   background-color: #ed1e79;
   color: #fff;
-}
-
-.logo {
-  width: 3rem;
-  height: 3rem;
 }
 
 .active svg {
